@@ -2,14 +2,14 @@
   "proxmox": {
     "api_host": "",
     "api_user": "root@pam",
-    "token_id": "",
+    "token_id": "root@pam!k8s-developer",
     "node": "pve",
-    "storage": "local-lvm",
+    "storage": "pool1",
     "bridge": "vmbr0",
-    "template": "ubuntu-2204",
+    "template": "ubuntu-26.04.1.iso",
     "cidr_prefix": 24,
     "gateway": "",
-    "nameserver": "1.1.1.1"
+    "nameserver": "192.168.0.60"
   },
   "cluster": {
     "name": "alpha5",
